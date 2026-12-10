@@ -1,0 +1,49 @@
+TEZ SAVUNMASI SONRASI GÖRÜŞME VE KARAR KAYDI
+Tarih: 9 Aralık 2026
+Durum: Yalnızca görüşme notudur. Tez, sunum ve analiz dosyalarında değişiklik yapılması henüz istenmiyor. Kullanıcı muhtemelen akşam uygulamaya geçmek istiyor. Bu kayıt yereldir; GitHub'a yüklenmedi.
+
+SÜRÜM GÜVENLİĞİ
+Son jüri sürümü: dosya-ozellikleri-guncel-2026-11-16/GOKHAN-KAYA-TEZ-GUNCEL-16-11-2026.docx ve PDF (tez-calisma-ciktilari-2026-10-20 altında). Danışmanın 22/23 Kasım notlu PDF'si daha eski gövde içerebilir. Eski kaynakça, tarih, anlatım ve metadata düzeltmeleri geri alınmayacak. Mevcut yerel depo eski olabilir; uygulamadan önce son gerçek sürüm doğrulanacak. Orijinaller korunacak, ayrı sürüm üretilecek.
+
+YENİ BAŞLIK
+Proje Tabanlı Öğrenme Yöntemi ile Yürütülen Derslerde Fen Bilgisi Öğretmen Adaylarının Problem Çözme ve İletişim Becerilerinin İncelenmesi: Doğal Afetler Örneği
+İngilizce tutanakta okunan: An Examination of Preservice Science Teachers’ Problem-Solving and Communication Skills in Project-Based Learning Lessons on Natural Disasters
+Savunma tutanağında 27 Kasım 2026 oy birliğiyle kabul işaretli. Kullanıcı düzeltmelerden sonra son onay bekliyor. Kişisel kimlik/öğrenci numaraları bu nota alınmadı.
+
+KESİNLEŞEN İÇERİK KARARLARI
+1. Öz değerlendirme ifadesi tezin genelinden kaldırılacak. Ölçeklerin tanıtımı doğru kalacak. Tekrarlanan sınır çizme, açık olanı açıklama, bu şu anlama gelmez türü savunmacı/meta anlatım azaltılacak. Gerekli yöntem ve sınırlılık bilgisi uygun yerde bir kez verilecek. Bilgi ve anlam korunacak.
+2. Görüşme araştırması tamamen çıkarılacak: ilgili amaç/soru, özet, görüşme formu ve geliştirilmesi, görüşmeci seçimi, veri toplama, kodlama/içerik analizi/uzman incelemesi, nitel bulgular ve alıntılar, bunlara dayalı tartışma/öneriler, form/kod kitabı ekleri ve ilgili dizin/gönderimler birlikte temizlenecek. Kullanılmayan kaynaklar kontrol edilecek. Eski dosyalar arşivde korunacak. Araştırma yalnız iki ölçeğin nicel verilerine dayanacak.
+3. Öğretim sürecindeki rehberlik ve grup görüşmeleri uygulama anlatımında kalacak. Bunlar çıkarılan araştırma görüşmeleriyle karıştırılmayacak.
+4. Uygulama derinleştirilecek: PTÖ literatüründeki bileşen/aşama, gerçek etkinlik, ders içi/dışı görev, araştırmacı ve öğrenci rolü, mevcut ürün/görsel örneği eşleştirilecek. Sayfa doldurmak için değil, gerçek süreci görünür kılmak için. Fotoğraf, afiş ve ürün örnekleri artırılacak. Haftalar ve görevler gerçek kayıtlara dayanacak.
+5. Giriş ve problem durumu akışı yeniden kurulacak; çalışma listesi görünümünden çıkarılıp kaynaklı gerekçe kurulacak; tekrarlar giderilecek. Problemdeki işlem anlatımı yönteme taşınacak. Amaç ve sorular tutarlı olacak. Araştırmanın önemi kendi çalışmamızın ihtiyacı, fen öğretmen adayları, doğal afetler, problem çözme ve iletişimin birlikte ele alınması bakımından somutlaştırılacak. Jüri üyelerinin yayınlarını sırf isimleri için ekleme kararı yok.
+6. PTÖ literatürü tanım, gelişim, proje üretme/PTÖ ayrımı, basamaklar ve öğretim işlevleri bakımından genişletilecek. OECD ve eğitim başarısı yüksek ülkelerin ilgili çerçeveleri kullanılabilir. Yakın tarihli tezler kaynak keşfine yardımcı olabilir; asıl kaynaklar okunup doğrulanacak. Kuramsal bölüm, yöntem ve uygulama birbirini destekleyecek. Gerçekte yapılmayan işlem eklenmeyecek; unutulmuş gerçek uygulamalar kullanıcıya hatırlatıcı sorularla netleştirilecek.
+7. Başlangıçtaki 57 kişilik liste ile analizdeki 40 kişi ilişkisi çalışma grubunda tek bir açık yerde anlatılacak; sürekli vurgulanmayacak. Devamsızlık/eksik ölçüm ayrıntıları kayıtla doğrulanmadan 17 kişiye tek tek neden atanmayacak. Analiz tablolarındaki normal N gösterimleri devam edebilir.
+8. PÇBÖ'nün özgün puan yönü korunacak. Jüri önce yön değişimini tartışmış, sonra özgün yapıyı koruyup açıklamayı istemiş. Daha önce doğrulanan puanlama yeniden değiştirilmez. Düşük puanın olumlu yorumlanması araç yönergesi ve gerçek kaynaklarla açıklanacak. Oya hocanın gönderdiği ekran görüntüleri kaynak keşfi için kullanılabilir; klinik örnekler öğrencilere etiket olarak aktarılmayacak.
+9. İletişim ortalamasındaki artış ve istatistiksel olarak anlamlı olmama birlikte doğru verilecek. Toplam puan (25–125) ya da açık tanımlı 100'lük gösterim seçeneği konuşuldu; nihai gösterim henüz kesinleşmedi. Ham veriden, yuvarlanmamış değerlerle hesaplanmalı. Ölçek dönüşümü p değerini değiştirmez; değişimi abartmak için kullanılmaz.
+10. Şekil 4.1 çıkarılacak; metin gönderimleri ve şekil listesi güncellenecek. Alt boyutların bulguları ve tartışması daha kapsamlı ele alınacak.
+11. Normallikte çarpıklık/basıklık, Shapiro-Wilk ve neden iki kez normallik incelemesi olduğu değerlendirilecek. Jürinin alt boyutlarda tutarlı analiz talebi var; tüm alt boyutların parametrik olmayan analizleri ve toplamların kapsamı gerçek veriyle uygulama aşamasında netleştirilecek. Korelasyon önerisi zorunlu değil; soru ve puan türü belirlenmeden analiz yapılmayacak. Şu an hiçbir analiz çalıştırılmayacak.
+12. TR/EN özetlerde sayısal değerler kaldırılacak, sözel sonuçlar ve tutarlı test adları kalacak. Kısaltmalar bir kez ön bölümde, kılavuzun sıralamasına uygun; SS/dz listeden çıkarılacak. APA7 metin içi üç ve üzeri yazarda ilk yazar+vd.; kaynakçanın yazar yazımı ayrı kurala tabi. p yazımı ve kılavuz birlikte kontrol edilecek. Gövde iki yana yaslama, bozuk şekil başlıkları, dizinler ve tablo bölünmeleri kontrol edilecek; yazıları aşırı küçültme yok.
+13. Etik açıklamaları yöntem bölümüne eklemek Oya hocanın talebi. Kullanıcı enstitü etik kurul onayı ve ölçek kullanım izinlerini sağlayacak; henüz bu kayıt açısından teslim alınmış sayılmıyor. Gerçek belge adı/tarih/sayı/kapsamına göre yöntem ve ekler düzenlenecek. Gerçek Word görünümü ve benzerlik raporu tamamlanmış varsayılmayacak.
+
+9 ARALIK SON MESAJINDA KULLANICI TARAFINDAN DOĞRULANAN UYGULAMA AYRINTILARI
+- Grupları öğrenciler kendi tercihleriyle kurdu. Rastgele grup ataması yok.
+- İlk proje fikirleri sözlü açıklama, yazılı öneri, çizim ve taslak biçimlerinde sunuldu. Her grubun aynı standart formu doldurduğu ayrıca doğrulanmadı.
+- Fikirleri değerlendirirken gerçek bir probleme çözüm getirme, ürün ortaya çıkarabilme ve uygulanabilirlik esas alındı. Ütopik çözümler yerine yapılabilir çözümler arandı.
+- Öğrenciler ders dışında araştırma yaptı, uzman görüşüne başvurdu ve grup olarak bir araya gelerek çalıştı. Uzmanların kimliği ve görüş konuları henüz ayrıntılanmadı.
+- Her hafta sonunda bir sonraki hafta için hazırlık/görev beklentileri bildirildi; öğrenciler hafta boyunca çalışıp derse hazır geldi.
+- Araştırmacı süreçte ulaşılabilirdi; isteyen öğrenci iletişime geçerek görüş alabildi. İletişim kanalı belirtilmedi; WhatsApp/e-posta vb. varsayılmayacak.
+- Araştırmacı bildiği malzeme seçeneklerini ve öğrencilerin araştırıp malzeme bulabileceği yerlerin listesini verdi. Malzeme satın alma/finansman sağlama iddiası yok.
+- Ara sunumlarda isteyen her öğrenci diğer gruplara sorular sorup geri bildirim verebildi. Zorunlu yapılandırılmış akran notlandırması yapıldığı ileri sürülmeyecek.
+- Başlangıçta belirsiz, yapılabilirliği kesin olmayan ve zor çözümler vardı; süreçte fikirler olgunlaşıp uygulanabilir ürünler ortaya çıktı. Somut bir proje için önce/sonra örneği henüz belirlenmedi. Teknik etkinlik testi yapıldığı varsayılmayacak.
+- Drive'da proje ürünü fotoğrafları, proje afişleri ve öğrencilerin anlatım videoları mevcut. Daha sonra arşiv kontrol edilip gerçek örnekler seçilecek. Videoların bulunması yeni bir nitel araştırma/kodlama yapıldığı anlamına gelmeyecek.
+- Ürün ve süreç değerlendirmesi ders notu için kullanıldı. Önceki son tezde bu sistemin açıklaması var; en son sürümden kontrol edilerek korunacak.
+
+RUBRİK KAPSAMI — KARIŞTIRILMAYACAK
+A) Araştırma ölçüm araçları: PÇBÖ ve İletişim Becerileri Ölçeği; araç tanıtımı ve nicel analiz için gerekli ayrıntılar korunur.
+B) Dersin proje ürünü ve süreç notlandırma sistemi/rubriği: ölçütleri ve amacı görünür olacak, uzun puan açıklamalarına gereksiz yer ayrılmayacak. Önceki kısa tutma kararı buna aittir.
+C) PTÖ uygulaması: ders içi/dışı aşamalar, roller, görevler, rehberlik, uzman/akran katkısı, ürün geliştirme ve örnekler ayrıntılı anlatılacak. B maddesindeki kısalık C'yi kısıtlamaz.
+
+SONRAKİ GÖRÜŞMELERDE NETLEŞEBİLECEK NOKTALAR
+Somut proje bazında ilk fikir-son ürün değişimi; uzmanlara hangi konuda başvurulduğu; gerçek haftalık zaman çizelgesi ve görevler; uygun ürün/afiş/fotoğraf örneklerinin seçimi; etik/ölçek izin belgeleri; son dosya ve gerçek veri sürümünün doğrulanması. Bunların hiçbiri yapılmış gibi eklenmeyecek.
+
+10 ARALIK GÜNCELLEMESİ: Kullanıcı yeni kopyada bütün düzenlemeleri uygulamayı yetkilendirdi. Yukarıdaki görüşme aşaması kaydı tarihseldir; yeni durum ve beklenen bilgiler DURUM-VE-DEVAM-NOTU.txt dosyasındadır.
