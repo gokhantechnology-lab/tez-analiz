@@ -21,7 +21,7 @@
   "tables": [
     {
       "title": "Tablo 2.1. İlgili Araştırmaların Karşılaştırılması",
-      "pdf_page": 45,
+      "pdf_page": 44,
       "rows": 5,
       "whole_table_on_caption_page": true,
       "missing_cells": []
@@ -253,10 +253,32 @@
     "Etik/enstitü onay belgesi taraması",
     "İki ölçeğin kullanım izinleri"
   ],
-  "pending_user_details": [
-    "Eğitim-öğretim yılı/dönemi ve haftalık ders saati",
-    "Uzman danışmalarının alanı ve somut proje revizyon örneği"
-  ],
+  "pending_user_details": [],
+  "user_clarifications": {
+    "expert_consultation": "Problem, çözüm, proje ve ürüne göre değişen danışma; alan adı verilmez",
+    "idea_revision": "Grup içi tartışma, araştırmacı ve akran geri bildirimi; somut proje bazında kayıt yok"
+  },
+  "record_based_dates": {
+    "iletisim_analiz_pre": {
+      "2024-11-12": 40
+    },
+    "iletisim_analiz_post": {
+      "2025-01-07": 18,
+      "2025-01-08": 15,
+      "2025-01-13": 5,
+      "2025-01-14": 2
+    },
+    "problem_cozme_analiz_pre": {
+      "2024-11-12": 40
+    },
+    "problem_cozme_analiz_post": {
+      "2025-01-07": 18,
+      "2025-01-08": 14,
+      "2025-01-09": 1,
+      "2025-01-13": 5,
+      "2025-01-14": 2
+    }
+  },
   "not_claimed_complete": [
     "Gerçek Microsoft Word uygulamasında görünüm",
     "Güncel benzerlik raporu"

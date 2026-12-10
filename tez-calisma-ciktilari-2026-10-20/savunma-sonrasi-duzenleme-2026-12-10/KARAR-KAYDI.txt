@@ -47,3 +47,5 @@ SONRAKİ GÖRÜŞMELERDE NETLEŞEBİLECEK NOKTALAR
 Somut proje bazında ilk fikir-son ürün değişimi; uzmanlara hangi konuda başvurulduğu; gerçek haftalık zaman çizelgesi ve görevler; uygun ürün/afiş/fotoğraf örneklerinin seçimi; etik/ölçek izin belgeleri; son dosya ve gerçek veri sürümünün doğrulanması. Bunların hiçbiri yapılmış gibi eklenmeyecek.
 
 10 ARALIK GÜNCELLEMESİ: Kullanıcı yeni kopyada bütün düzenlemeleri uygulamayı yetkilendirdi. Yukarıdaki görüşme aşaması kaydı tarihseldir; yeni durum ve beklenen bilgiler DURUM-VE-DEVAM-NOTU.txt dosyasındadır.
+
+10 ARALIK EK GERİ BİLDİRİM: Yöntem ve genel anlatımda çalışmanın sağladıkları öne çıkarılacak. Tek gruplu desen, yalnız olanak yetersizliğiyle gerekçelendirilmeyecek; aynı kişilerin başlangıç/son ölçümlerinin eşleştirilmesine uygunluğu anlatılacak. Sınırlılıklar uygun yerde kısa ve doğru kalacak. Uzman danışmaları problem ve ürüne göre değişir; fikirler grup içi tartışma, araştırmacı ve akran geri bildirimiyle gelişmiştir; somut proje bazında revizyon kaydı yoktur. Ölçüm tarihleri gerçek kayıtlardan doğrulanmıştır.
