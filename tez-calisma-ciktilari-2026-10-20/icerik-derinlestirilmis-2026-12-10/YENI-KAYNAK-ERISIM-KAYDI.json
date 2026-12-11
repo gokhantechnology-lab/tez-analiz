@@ -1,0 +1,52 @@
+{
+  "prior_access_record": "../savunma-sonrasi-duzenleme-2026-12-10/KAYNAK-ERISIM-KAYDI.json",
+  "new_sources": [
+    {
+      "author": "Fatih Erdem İnce",
+      "thesis_no": "866637",
+      "url": "https://tez.yok.gov.tr/UlusalTezMerkezi/tezBilgiDetay.jsp?kayitNo=GaJEX46dbG99jZr4HXc-FA&tezNo=JJA6w5wasGoMidCwXyB3Hg",
+      "access_level": "Tam PDF ve YÖK katalog künyesi; ilgili sayfalar okundu",
+      "read_pdf_pages": [
+        83,
+        86,
+        87,
+        88,
+        89,
+        90,
+        94,
+        105
+      ],
+      "pdf_sha256": "32cbc3370ec70c0993d398d6b9118b728f8e1f69eb884e7b7eefc2798bfe5807",
+      "used_in": [
+        "2.6 ilgili çalışmalar",
+        "Tablo 2.3",
+        "5.2 tartışma",
+        "Kaynakça"
+      ]
+    },
+    {
+      "author": "Tuğçe Tahmas",
+      "thesis_no": "961810",
+      "url": "https://tez.yok.gov.tr/UlusalTezMerkezi/tezBilgiDetay.jsp?kayitNo=Z0OJU5R9uFOGX3QIfyKg6A&tezNo=RRicicHhGEvh_nhLFbSRgQ",
+      "access_level": "Tam PDF ve YÖK katalog künyesi; ilgili sayfalar okundu",
+      "read_pdf_pages": [
+        46,
+        52,
+        54,
+        55,
+        71,
+        76,
+        83,
+        84
+      ],
+      "pdf_sha256": "b254a9a8916726f9be331b84e59c79f39bbecd51915a6b0f18b5d52ca224ee0e",
+      "used_in": [
+        "2.6 ilgili çalışmalar",
+        "Tablo 2.3",
+        "5.2 tartışma",
+        "Kaynakça"
+      ]
+    }
+  ],
+  "other_example_theses": "ORNEK-TEZ-OKUMA-KAYDI.json; yalnız yapısal inceleme, içerik atfı eklenmedi"
+}

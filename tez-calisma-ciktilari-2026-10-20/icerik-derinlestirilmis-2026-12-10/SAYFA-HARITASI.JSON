@@ -1,0 +1,1146 @@
+[
+  {
+    "text": "ETİK BEYANI",
+    "name": "RevDec10_60000",
+    "level": 1,
+    "kind": "H",
+    "pdf_page": 4,
+    "page_label": "i"
+  },
+  {
+    "text": "ÖNSÖZ",
+    "name": "RevDec10_60001",
+    "level": 1,
+    "kind": "H",
+    "pdf_page": 5,
+    "page_label": "ii"
+  },
+  {
+    "text": "ÖZET",
+    "name": "RevDec10_60002",
+    "level": 1,
+    "kind": "H",
+    "pdf_page": 6,
+    "page_label": "iii"
+  },
+  {
+    "text": "ABSTRACT",
+    "name": "RevDec10_60003",
+    "level": 1,
+    "kind": "H",
+    "pdf_page": 7,
+    "page_label": "iv"
+  },
+  {
+    "text": "1. BÖLÜM: GİRİŞ",
+    "name": "RevDec10_60004",
+    "level": 1,
+    "kind": "H",
+    "pdf_page": 14,
+    "page_label": "1"
+  },
+  {
+    "text": "1.1. Problem Durumu",
+    "name": "RevDec10_60005",
+    "level": 2,
+    "kind": "H",
+    "pdf_page": 19,
+    "page_label": "6"
+  },
+  {
+    "text": "Araştırma Problemi",
+    "name": "RevDec10_60006",
+    "level": 3,
+    "kind": "H",
+    "pdf_page": 20,
+    "page_label": "7"
+  },
+  {
+    "text": "Araştırma Soruları",
+    "name": "RevDec10_60007",
+    "level": 3,
+    "kind": "H",
+    "pdf_page": 21,
+    "page_label": "8"
+  },
+  {
+    "text": "1.2. Araştırmanın Amacı",
+    "name": "RevDec10_60008",
+    "level": 2,
+    "kind": "H",
+    "pdf_page": 21,
+    "page_label": "8"
+  },
+  {
+    "text": "1.3. Araştırmanın Önemi",
+    "name": "RevDec10_60009",
+    "level": 2,
+    "kind": "H",
+    "pdf_page": 21,
+    "page_label": "8"
+  },
+  {
+    "text": "1.4. Araştırmanın Sınırlılıkları",
+    "name": "RevDec10_60010",
+    "level": 2,
+    "kind": "H",
+    "pdf_page": 23,
+    "page_label": "10"
+  },
+  {
+    "text": "1.5. Araştırmanın Varsayımları",
+    "name": "RevDec10_60011",
+    "level": 2,
+    "kind": "H",
+    "pdf_page": 23,
+    "page_label": "10"
+  },
+  {
+    "text": "1.6. Tanımlar",
+    "name": "RevDec10_60012",
+    "level": 2,
+    "kind": "H",
+    "pdf_page": 24,
+    "page_label": "11"
+  },
+  {
+    "text": "2. BÖLÜM: KAVRAMSAL ÇERÇEVE VE İLGİLİ ARAŞTIRMALAR",
+    "name": "RevDec10_60013",
+    "level": 1,
+    "kind": "H",
+    "pdf_page": 26,
+    "page_label": "13"
+  },
+  {
+    "text": "2.1. Fen Eğitimi ve Güncel Beceri Çerçeveleri",
+    "name": "RevDec10_60014",
+    "level": 2,
+    "kind": "H",
+    "pdf_page": 26,
+    "page_label": "13"
+  },
+  {
+    "text": "2.2. Problem Çözme Becerileri",
+    "name": "RevDec10_60015",
+    "level": 2,
+    "kind": "H",
+    "pdf_page": 28,
+    "page_label": "15"
+  },
+  {
+    "text": "2.3. İletişim Becerileri",
+    "name": "RevDec10_60016",
+    "level": 2,
+    "kind": "H",
+    "pdf_page": 33,
+    "page_label": "20"
+  },
+  {
+    "text": "2.4. Proje Tabanlı Öğrenme Yaklaşımı",
+    "name": "RevDec10_60017",
+    "level": 2,
+    "kind": "H",
+    "pdf_page": 38,
+    "page_label": "25"
+  },
+  {
+    "text": "2.4.1. Yaklaşımın Gelişimi ve Proje Çalışmalarından Ayrılan Özellikleri",
+    "name": "RevDec10_60018",
+    "level": 3,
+    "kind": "H",
+    "pdf_page": 39,
+    "page_label": "26"
+  },
+  {
+    "text": "2.4.2. Temel İlkeler ve Öğrenme Görevinin Yapılandırılması",
+    "name": "RevDec10_60019",
+    "level": 3,
+    "kind": "H",
+    "pdf_page": 40,
+    "page_label": "27"
+  },
+  {
+    "text": "2.4.3. Proje Tabanlı Öğrenmenin Aşamaları ve Öğretimsel İşlevleri",
+    "name": "RevDec10_60020",
+    "level": 3,
+    "kind": "H",
+    "pdf_page": 43,
+    "page_label": "30"
+  },
+  {
+    "text": "2.4.4. Öğretmen Rehberliği ve Grup İçi Çalışma",
+    "name": "RevDec10_60022",
+    "level": 3,
+    "kind": "H",
+    "pdf_page": 46,
+    "page_label": "33"
+  },
+  {
+    "text": "2.4.5. Süreç, Ürün ve Beceri Değerlendirmesi",
+    "name": "RevDec10_60023",
+    "level": 3,
+    "kind": "H",
+    "pdf_page": 49,
+    "page_label": "36"
+  },
+  {
+    "text": "2.5. Afet Eğitimi ve Afet Bilinci",
+    "name": "RevDec10_60024",
+    "level": 2,
+    "kind": "H",
+    "pdf_page": 51,
+    "page_label": "38"
+  },
+  {
+    "text": "2.6. Konuyla İlgili Yapılmış Çalışmalar",
+    "name": "RevDec10_60025",
+    "level": 2,
+    "kind": "H",
+    "pdf_page": 54,
+    "page_label": "41"
+  },
+  {
+    "text": "3. BÖLÜM: YÖNTEM",
+    "name": "RevDec10_60029",
+    "level": 1,
+    "kind": "H",
+    "pdf_page": 62,
+    "page_label": "49"
+  },
+  {
+    "text": "3.1. Araştırma Modeli",
+    "name": "RevDec10_60030",
+    "level": 2,
+    "kind": "H",
+    "pdf_page": 62,
+    "page_label": "49"
+  },
+  {
+    "text": "3.2. Çalışma Grubu",
+    "name": "RevDec10_60031",
+    "level": 2,
+    "kind": "H",
+    "pdf_page": 63,
+    "page_label": "50"
+  },
+  {
+    "text": "3.3. Veri Toplama Araçları",
+    "name": "RevDec10_60033",
+    "level": 2,
+    "kind": "H",
+    "pdf_page": 63,
+    "page_label": "50"
+  },
+  {
+    "text": "3.3.1. İletişim Becerileri Ölçeği (İBDÖ)",
+    "name": "RevDec10_60034",
+    "level": 3,
+    "kind": "H",
+    "pdf_page": 63,
+    "page_label": "50"
+  },
+  {
+    "text": "3.3.2. Problem Çözme Becerileri Ölçeği (PÇBÖ)",
+    "name": "RevDec10_60035",
+    "level": 3,
+    "kind": "H",
+    "pdf_page": 65,
+    "page_label": "52"
+  },
+  {
+    "text": "3.4. Uygulama Süreci",
+    "name": "RevDec10_60037",
+    "level": 2,
+    "kind": "H",
+    "pdf_page": 66,
+    "page_label": "53"
+  },
+  {
+    "text": "3.4.1. Grupların Oluşturulması ve Proje Görevlerinin Belirlenmesi",
+    "name": "RevDec10_60039",
+    "level": 3,
+    "kind": "H",
+    "pdf_page": 67,
+    "page_label": "54"
+  },
+  {
+    "text": "3.4.2. Haftalık Ders İçi ve Ders Dışı Çalışmalar",
+    "name": "RevDec10_60040",
+    "level": 3,
+    "kind": "H",
+    "pdf_page": 67,
+    "page_label": "54"
+  },
+  {
+    "text": "3.4.3. PTÖ Bileşenlerinin Uygulamadaki Karşılıkları",
+    "name": "RevDec10_60045",
+    "level": 3,
+    "kind": "H",
+    "pdf_page": 71,
+    "page_label": "58"
+  },
+  {
+    "text": "3.4.4. Geliştirilen Projeler ve Ürün Örnekleri",
+    "name": "RevDec10_60049",
+    "level": 3,
+    "kind": "H",
+    "pdf_page": 71,
+    "page_label": "58"
+  },
+  {
+    "text": "3.4.5. Ürün Örneklerinde Problem, Bilgi ve Tasarım İlişkisi",
+    "name": "RevDec10_60059",
+    "level": 3,
+    "kind": "H",
+    "pdf_page": 79,
+    "page_label": "66"
+  },
+  {
+    "text": "3.5. Verilerin Analizi",
+    "name": "RevDec10_60062",
+    "level": 2,
+    "kind": "H",
+    "pdf_page": 82,
+    "page_label": "69"
+  },
+  {
+    "text": "3.5.1. Analiz Adımları ve Göstergelerin Raporlanması",
+    "name": "RevDec10_60065",
+    "level": 3,
+    "kind": "H",
+    "pdf_page": 83,
+    "page_label": "70"
+  },
+  {
+    "text": "3.6. Araştırmanın Etik Boyutu",
+    "name": "RevDec10_60066",
+    "level": 2,
+    "kind": "H",
+    "pdf_page": 84,
+    "page_label": "71"
+  },
+  {
+    "text": "3.7. Araştırmacının Rolü",
+    "name": "RevDec10_60067",
+    "level": 2,
+    "kind": "H",
+    "pdf_page": 85,
+    "page_label": "72"
+  },
+  {
+    "text": "4. BULGULAR",
+    "name": "RevDec10_60068",
+    "level": 1,
+    "kind": "H",
+    "pdf_page": 86,
+    "page_label": "73"
+  },
+  {
+    "text": "4.1. Problem Çözme Becerilerine İlişkin Bulgular",
+    "name": "RevDec10_60069",
+    "level": 2,
+    "kind": "H",
+    "pdf_page": 86,
+    "page_label": "73"
+  },
+  {
+    "text": "4.1.1. PÇBÖ Toplam",
+    "name": "RevDec10_60071",
+    "level": 3,
+    "kind": "H",
+    "pdf_page": 86,
+    "page_label": "73"
+  },
+  {
+    "text": "4.1.2. Problem Çözmeye Güvenme",
+    "name": "RevDec10_60073",
+    "level": 3,
+    "kind": "H",
+    "pdf_page": 87,
+    "page_label": "74"
+  },
+  {
+    "text": "4.1.3. Yaklaşma–Kaçınma Stili",
+    "name": "RevDec10_60075",
+    "level": 3,
+    "kind": "H",
+    "pdf_page": 88,
+    "page_label": "75"
+  },
+  {
+    "text": "4.1.4. Kişisel Kontrol",
+    "name": "RevDec10_60077",
+    "level": 3,
+    "kind": "H",
+    "pdf_page": 89,
+    "page_label": "76"
+  },
+  {
+    "text": "4.2. İletişim Becerilerine İlişkin Bulgular",
+    "name": "RevDec10_60079",
+    "level": 2,
+    "kind": "H",
+    "pdf_page": 90,
+    "page_label": "77"
+  },
+  {
+    "text": "4.2.1. İletişim Becerileri Toplam",
+    "name": "RevDec10_60081",
+    "level": 3,
+    "kind": "H",
+    "pdf_page": 90,
+    "page_label": "77"
+  },
+  {
+    "text": "4.2.2. İletişim İlkeleri ve Temel Beceriler",
+    "name": "RevDec10_60083",
+    "level": 3,
+    "kind": "H",
+    "pdf_page": 91,
+    "page_label": "78"
+  },
+  {
+    "text": "4.2.3. Kendini İfade Etme",
+    "name": "RevDec10_60085",
+    "level": 3,
+    "kind": "H",
+    "pdf_page": 92,
+    "page_label": "79"
+  },
+  {
+    "text": "4.2.4. Etkin Dinleme ve Sözel Olmayan İletişim",
+    "name": "RevDec10_60087",
+    "level": 3,
+    "kind": "H",
+    "pdf_page": 93,
+    "page_label": "80"
+  },
+  {
+    "text": "4.2.5. İletişim Kurmaya İsteklilik",
+    "name": "RevDec10_60089",
+    "level": 3,
+    "kind": "H",
+    "pdf_page": 94,
+    "page_label": "81"
+  },
+  {
+    "text": "4.3. Toplam ve Alt Boyut Sonuçlarının Birlikte Değerlendirilmesi",
+    "name": "RevDec10_60091",
+    "level": 2,
+    "kind": "H",
+    "pdf_page": 95,
+    "page_label": "82"
+  },
+  {
+    "text": "5. SONUÇ, TARTIŞMA VE ÖNERİLER",
+    "name": "RevDec10_60092",
+    "level": 1,
+    "kind": "H",
+    "pdf_page": 96,
+    "page_label": "83"
+  },
+  {
+    "text": "5.1. Sonuçlar",
+    "name": "RevDec10_60093",
+    "level": 2,
+    "kind": "H",
+    "pdf_page": 96,
+    "page_label": "83"
+  },
+  {
+    "text": "5.2. Tartışma",
+    "name": "RevDec10_60094",
+    "level": 2,
+    "kind": "H",
+    "pdf_page": 97,
+    "page_label": "84"
+  },
+  {
+    "text": "5.2.1. Problem Çözme Toplam Sonucu ve PTÖ Görevleri",
+    "name": "RevDec10_60095",
+    "level": 3,
+    "kind": "H",
+    "pdf_page": 97,
+    "page_label": "84"
+  },
+  {
+    "text": "5.2.2. Problem Çözmeye Güvenme",
+    "name": "RevDec10_60096",
+    "level": 3,
+    "kind": "H",
+    "pdf_page": 99,
+    "page_label": "86"
+  },
+  {
+    "text": "5.2.3. Kişisel Kontrol",
+    "name": "RevDec10_60097",
+    "level": 3,
+    "kind": "H",
+    "pdf_page": 99,
+    "page_label": "86"
+  },
+  {
+    "text": "5.2.4. Yaklaşma–Kaçınma Stili ve Alt Boyutların Farklılaşması",
+    "name": "RevDec10_60098",
+    "level": 3,
+    "kind": "H",
+    "pdf_page": 100,
+    "page_label": "87"
+  },
+  {
+    "text": "5.2.5. İletişim Toplam Sonucu ve Etkileşim Düzeni",
+    "name": "RevDec10_60099",
+    "level": 3,
+    "kind": "H",
+    "pdf_page": 101,
+    "page_label": "88"
+  },
+  {
+    "text": "5.2.6. İletişim İlkeleri ve Temel Beceriler",
+    "name": "RevDec10_60100",
+    "level": 3,
+    "kind": "H",
+    "pdf_page": 102,
+    "page_label": "89"
+  },
+  {
+    "text": "5.2.7. Kendini İfade Etme",
+    "name": "RevDec10_60101",
+    "level": 3,
+    "kind": "H",
+    "pdf_page": 103,
+    "page_label": "90"
+  },
+  {
+    "text": "5.2.8. Etkin Dinleme ve Sözel Olmayan İletişim",
+    "name": "RevDec10_60102",
+    "level": 3,
+    "kind": "H",
+    "pdf_page": 103,
+    "page_label": "90"
+  },
+  {
+    "text": "5.2.9. İletişim Kurmaya İsteklilik",
+    "name": "RevDec10_60103",
+    "level": 3,
+    "kind": "H",
+    "pdf_page": 103,
+    "page_label": "90"
+  },
+  {
+    "text": "5.2.10. Öğretmen Eğitimi, Doğal Afetler ve Uygulama Bütünlüğü",
+    "name": "RevDec10_60104",
+    "level": 3,
+    "kind": "H",
+    "pdf_page": 104,
+    "page_label": "91"
+  },
+  {
+    "text": "5.3. Öneriler",
+    "name": "RevDec10_60105",
+    "level": 2,
+    "kind": "H",
+    "pdf_page": 106,
+    "page_label": "93"
+  },
+  {
+    "text": "5.3.1. Öğretim Uygulamalarına Yönelik Öneriler",
+    "name": "RevDec10_60106",
+    "level": 3,
+    "kind": "H",
+    "pdf_page": 106,
+    "page_label": "93"
+  },
+  {
+    "text": "5.3.2. Gelecek Araştırmalara Yönelik Öneriler",
+    "name": "RevDec10_60107",
+    "level": 3,
+    "kind": "H",
+    "pdf_page": 107,
+    "page_label": "94"
+  },
+  {
+    "text": "KAYNAKÇA",
+    "name": "RevDec10_60108",
+    "level": 1,
+    "kind": "H",
+    "pdf_page": 108,
+    "page_label": "95"
+  },
+  {
+    "text": "EKLER",
+    "name": "RevDec10_60109",
+    "level": 1,
+    "kind": "H",
+    "pdf_page": 113,
+    "page_label": "100"
+  },
+  {
+    "text": "Ek 1. İletişim Becerileri Ölçeği",
+    "name": "RevDec10_60110",
+    "level": 2,
+    "kind": "H",
+    "pdf_page": 113,
+    "page_label": "100"
+  },
+  {
+    "text": "Ek 2. Problem Çözme Becerileri Ölçeği",
+    "name": "RevDec10_60114",
+    "level": 2,
+    "kind": "H",
+    "pdf_page": 115,
+    "page_label": "102"
+  },
+  {
+    "text": "Ek 3. Uygulamada Hazırlanan Proje ve Poster Örnekleri",
+    "name": "RevDec10_60119",
+    "level": 2,
+    "kind": "H",
+    "pdf_page": 119,
+    "page_label": "106"
+  },
+  {
+    "text": "Ek 4. Uygulama Arşivindeki Projelerin Özeti",
+    "name": "RevDec10_60139",
+    "level": 2,
+    "kind": "H",
+    "pdf_page": 138,
+    "page_label": "125"
+  },
+  {
+    "text": "Tablo 2.1. İlgili Araştırmaların Karşılaştırılması",
+    "name": "RevDec10_60026",
+    "level": 1,
+    "kind": "T",
+    "pdf_page": 60,
+    "page_label": "47"
+  },
+  {
+    "text": "Tablo 2.2. İlgili Araştırmaların Karşılaştırılması — Devam Eden Araştırmalar",
+    "name": "RevDec10_60027",
+    "level": 1,
+    "kind": "T",
+    "pdf_page": 60,
+    "page_label": "47"
+  },
+  {
+    "text": "Tablo 2.3. Yakın Tarihli Tezlerin Araştırma Bağlamıyla İlişkisi",
+    "name": "RevDec10_60028",
+    "level": 1,
+    "kind": "T",
+    "pdf_page": 61,
+    "page_label": "48"
+  },
+  {
+    "text": "Tablo 3.1 Çalışma Grubunun Temel Özellikleri",
+    "name": "RevDec10_60032",
+    "level": 1,
+    "kind": "T",
+    "pdf_page": 63,
+    "page_label": "50"
+  },
+  {
+    "text": "Tablo 3.2. Araştırmada Kullanılan Veri Toplama Araçlarının Özellikleri",
+    "name": "RevDec10_60036",
+    "level": 1,
+    "kind": "T",
+    "pdf_page": 66,
+    "page_label": "53"
+  },
+  {
+    "text": "Tablo 3.3. 1. ve 2. Haftalarda Etkinlikler ve Roller",
+    "name": "RevDec10_60041",
+    "level": 1,
+    "kind": "T",
+    "pdf_page": 69,
+    "page_label": "56"
+  },
+  {
+    "text": "Tablo 3.4. 3. ve 4. Haftalarda Etkinlikler ve Roller",
+    "name": "RevDec10_60042",
+    "level": 1,
+    "kind": "T",
+    "pdf_page": 69,
+    "page_label": "56"
+  },
+  {
+    "text": "Tablo 3.5. 5. ve 6. Haftalarda Etkinlikler ve Roller",
+    "name": "RevDec10_60043",
+    "level": 1,
+    "kind": "T",
+    "pdf_page": 69,
+    "page_label": "56"
+  },
+  {
+    "text": "Tablo 3.6. 7. ve 8. Haftalarda Etkinlikler ve Roller",
+    "name": "RevDec10_60044",
+    "level": 1,
+    "kind": "T",
+    "pdf_page": 70,
+    "page_label": "57"
+  },
+  {
+    "text": "Tablo 3.7. PTÖ Bileşenleri ile Uygulamanın Eşleştirilmesi (1)",
+    "name": "RevDec10_60046",
+    "level": 1,
+    "kind": "T",
+    "pdf_page": 71,
+    "page_label": "58"
+  },
+  {
+    "text": "Tablo 3.8. PTÖ Bileşenleri ile Uygulamanın Eşleştirilmesi (2)",
+    "name": "RevDec10_60047",
+    "level": 1,
+    "kind": "T",
+    "pdf_page": 71,
+    "page_label": "58"
+  },
+  {
+    "text": "Tablo 3.9. PTÖ Bileşenleri ile Uygulamanın Eşleştirilmesi (3)",
+    "name": "RevDec10_60048",
+    "level": 1,
+    "kind": "T",
+    "pdf_page": 71,
+    "page_label": "58"
+  },
+  {
+    "text": "Tablo 3.10. Uygulamada Geliştirilen Projeler: G1–G6",
+    "name": "RevDec10_60050",
+    "level": 1,
+    "kind": "T",
+    "pdf_page": 72,
+    "page_label": "59"
+  },
+  {
+    "text": "Tablo 3.11. Uygulamada Geliştirilen Projeler: G7–G12",
+    "name": "RevDec10_60051",
+    "level": 1,
+    "kind": "T",
+    "pdf_page": 72,
+    "page_label": "59"
+  },
+  {
+    "text": "Tablo 3.12. Uygulamada Geliştirilen Projeler: G13–G18",
+    "name": "RevDec10_60052",
+    "level": 1,
+    "kind": "T",
+    "pdf_page": 73,
+    "page_label": "60"
+  },
+  {
+    "text": "Tablo 3.13. Ders Kapsamındaki Proje Değerlendirme Ölçütleri",
+    "name": "RevDec10_60058",
+    "level": 1,
+    "kind": "T",
+    "pdf_page": 79,
+    "page_label": "66"
+  },
+  {
+    "text": "Tablo 3.14. PÇBÖ Fark Puanlarının Dağılım Özellikleri",
+    "name": "RevDec10_60063",
+    "level": 1,
+    "kind": "T",
+    "pdf_page": 82,
+    "page_label": "69"
+  },
+  {
+    "text": "Tablo 3.15. İletişim Becerileri Ölçeği Fark Puanlarının Dağılım Özellikleri",
+    "name": "RevDec10_60064",
+    "level": 1,
+    "kind": "T",
+    "pdf_page": 83,
+    "page_label": "70"
+  },
+  {
+    "text": "Tablo 4.1. PÇBÖ Ön Test ve Son Test Betimsel Değerleri",
+    "name": "RevDec10_60070",
+    "level": 1,
+    "kind": "T",
+    "pdf_page": 86,
+    "page_label": "73"
+  },
+  {
+    "text": "Tablo 4.2. PÇBÖ Toplam Puanlarının Wilcoxon Sıra Dağılımı",
+    "name": "RevDec10_60072",
+    "level": 1,
+    "kind": "T",
+    "pdf_page": 87,
+    "page_label": "74"
+  },
+  {
+    "text": "Tablo 4.3. Problem Çözmeye Güvenme Puanlarının Wilcoxon Sıra Dağılımı",
+    "name": "RevDec10_60074",
+    "level": 1,
+    "kind": "T",
+    "pdf_page": 88,
+    "page_label": "75"
+  },
+  {
+    "text": "Tablo 4.4. Yaklaşma–Kaçınma Stili Puanlarının Wilcoxon Sıra Dağılımı",
+    "name": "RevDec10_60076",
+    "level": 1,
+    "kind": "T",
+    "pdf_page": 88,
+    "page_label": "75"
+  },
+  {
+    "text": "Tablo 4.5. Kişisel Kontrol Puanlarının Wilcoxon Sıra Dağılımı",
+    "name": "RevDec10_60078",
+    "level": 1,
+    "kind": "T",
+    "pdf_page": 89,
+    "page_label": "76"
+  },
+  {
+    "text": "Tablo 4.6. İBDÖ Ön Test ve Son Test Betimsel Değerleri",
+    "name": "RevDec10_60080",
+    "level": 1,
+    "kind": "T",
+    "pdf_page": 90,
+    "page_label": "77"
+  },
+  {
+    "text": "Tablo 4.7. İletişim Becerileri Toplam Puanlarının Wilcoxon Sıra Dağılımı",
+    "name": "RevDec10_60082",
+    "level": 1,
+    "kind": "T",
+    "pdf_page": 91,
+    "page_label": "78"
+  },
+  {
+    "text": "Tablo 4.8. İletişim İlkeleri ve Temel Beceriler Puanlarının Wilcoxon Sıra Dağılımı",
+    "name": "RevDec10_60084",
+    "level": 1,
+    "kind": "T",
+    "pdf_page": 92,
+    "page_label": "79"
+  },
+  {
+    "text": "Tablo 4.9. Kendini İfade Etme Puanlarının Wilcoxon Sıra Dağılımı",
+    "name": "RevDec10_60086",
+    "level": 1,
+    "kind": "T",
+    "pdf_page": 92,
+    "page_label": "79"
+  },
+  {
+    "text": "Tablo 4.10. Etkin Dinleme ve Sözel Olmayan İletişim Puanlarının Wilcoxon Sıra Dağılımı",
+    "name": "RevDec10_60088",
+    "level": 1,
+    "kind": "T",
+    "pdf_page": 93,
+    "page_label": "80"
+  },
+  {
+    "text": "Tablo 4.11. İletişim Kurmaya İsteklilik Puanlarının Wilcoxon Sıra Dağılımı",
+    "name": "RevDec10_60090",
+    "level": 1,
+    "kind": "T",
+    "pdf_page": 94,
+    "page_label": "81"
+  },
+  {
+    "text": "Ek Tablo 1.1. Ölçek Maddeleri 1–9",
+    "name": "RevDec10_60111",
+    "level": 1,
+    "kind": "T",
+    "pdf_page": 113,
+    "page_label": "100"
+  },
+  {
+    "text": "Ek Tablo 1.2. Ölçek Maddeleri 10–18",
+    "name": "RevDec10_60112",
+    "level": 1,
+    "kind": "T",
+    "pdf_page": 114,
+    "page_label": "101"
+  },
+  {
+    "text": "Ek Tablo 1.3. Ölçek Maddeleri 19–25",
+    "name": "RevDec10_60113",
+    "level": 1,
+    "kind": "T",
+    "pdf_page": 114,
+    "page_label": "101"
+  },
+  {
+    "text": "Ek Tablo 2.1. Ölçek Maddeleri 1–9",
+    "name": "RevDec10_60115",
+    "level": 1,
+    "kind": "T",
+    "pdf_page": 115,
+    "page_label": "102"
+  },
+  {
+    "text": "Ek Tablo 2.2. Ölçek Maddeleri 10–18",
+    "name": "RevDec10_60116",
+    "level": 1,
+    "kind": "T",
+    "pdf_page": 116,
+    "page_label": "103"
+  },
+  {
+    "text": "Ek Tablo 2.3. Ölçek Maddeleri 19–27",
+    "name": "RevDec10_60117",
+    "level": 1,
+    "kind": "T",
+    "pdf_page": 117,
+    "page_label": "104"
+  },
+  {
+    "text": "Ek Tablo 2.4. Ölçek Maddeleri 28–35",
+    "name": "RevDec10_60118",
+    "level": 1,
+    "kind": "T",
+    "pdf_page": 118,
+    "page_label": "105"
+  },
+  {
+    "text": "Ek Tablo 4.1. Proje Özetleri: G1–G6",
+    "name": "RevDec10_60140",
+    "level": 1,
+    "kind": "T",
+    "pdf_page": 138,
+    "page_label": "125"
+  },
+  {
+    "text": "Ek Tablo 4.2. Proje Özetleri: G7–G12",
+    "name": "RevDec10_60141",
+    "level": 1,
+    "kind": "T",
+    "pdf_page": 138,
+    "page_label": "125"
+  },
+  {
+    "text": "Ek Tablo 4.3. Proje Özetleri: G13–G18",
+    "name": "RevDec10_60142",
+    "level": 1,
+    "kind": "T",
+    "pdf_page": 139,
+    "page_label": "126"
+  },
+  {
+    "text": "Şekil 2.1. Proje Sürecinin Beş Aşamalı Özeti",
+    "name": "RevDec10_60021",
+    "level": 1,
+    "kind": "F",
+    "pdf_page": 44,
+    "page_label": "31"
+  },
+  {
+    "text": "Şekil 3.1. Uygulama ve veri toplama sürecinin akışı",
+    "name": "RevDec10_60038",
+    "level": 1,
+    "kind": "F",
+    "pdf_page": 66,
+    "page_label": "53"
+  },
+  {
+    "text": "Şekil 3.2 G3 — Problem ve çözüm düşüncesini açıklayan Akıllı Dolap posteri",
+    "name": "RevDec10_60053",
+    "level": 1,
+    "kind": "F",
+    "pdf_page": 74,
+    "page_label": "61"
+  },
+  {
+    "text": "Şekil 3.3 G4 — Kuraklık problemine yönelik proje posteri",
+    "name": "RevDec10_60054",
+    "level": 1,
+    "kind": "F",
+    "pdf_page": 75,
+    "page_label": "62"
+  },
+  {
+    "text": "Şekil 3.4. G3 — Sensör ve Kilit Bileşenlerini Gösteren Dolap Maketi",
+    "name": "RevDec10_60055",
+    "level": 1,
+    "kind": "F",
+    "pdf_page": 76,
+    "page_label": "63"
+  },
+  {
+    "text": "Şekil 3.5. G4 — Toprak Nemi İzleme Düşüncesini Gösteren Model",
+    "name": "RevDec10_60056",
+    "level": 1,
+    "kind": "F",
+    "pdf_page": 77,
+    "page_label": "64"
+  },
+  {
+    "text": "Şekil 3.6. G15 — Su Baskını Problemine Yönelik Ev Maketi",
+    "name": "RevDec10_60057",
+    "level": 1,
+    "kind": "F",
+    "pdf_page": 78,
+    "page_label": "65"
+  },
+  {
+    "text": "Şekil 3.7. G2 — Obruk Problemine İlişkin Zemin Modeli",
+    "name": "RevDec10_60060",
+    "level": 1,
+    "kind": "F",
+    "pdf_page": 80,
+    "page_label": "67"
+  },
+  {
+    "text": "Şekil 3.8. G18 — Taşkın Problemine Yönelik Sünger Tabakalı Yol Materyali",
+    "name": "RevDec10_60061",
+    "level": 1,
+    "kind": "F",
+    "pdf_page": 81,
+    "page_label": "68"
+  },
+  {
+    "text": "Şekil E3.1 G1 — Çöl bölgelerinde su ihtiyacı",
+    "name": "RevDec10_60120",
+    "level": 1,
+    "kind": "F",
+    "pdf_page": 119,
+    "page_label": "106"
+  },
+  {
+    "text": "Şekil E3.2 G2 — Obruk oluşumu ve can–mal kaybı",
+    "name": "RevDec10_60121",
+    "level": 1,
+    "kind": "F",
+    "pdf_page": 120,
+    "page_label": "107"
+  },
+  {
+    "text": "Şekil E3.3 G3 — Depremde dolap kapaklarının açılması",
+    "name": "RevDec10_60122",
+    "level": 1,
+    "kind": "F",
+    "pdf_page": 121,
+    "page_label": "108"
+  },
+  {
+    "text": "Şekil E3.4 G3 — Depremde dolap kapaklarının açılması",
+    "name": "RevDec10_60123",
+    "level": 1,
+    "kind": "F",
+    "pdf_page": 122,
+    "page_label": "109"
+  },
+  {
+    "text": "Şekil E3.5 G4 — Tarım alanlarında kuraklık riski",
+    "name": "RevDec10_60124",
+    "level": 1,
+    "kind": "F",
+    "pdf_page": 123,
+    "page_label": "110"
+  },
+  {
+    "text": "Şekil E3.6 G4 — Tarım alanlarında kuraklık riski",
+    "name": "RevDec10_60125",
+    "level": 1,
+    "kind": "F",
+    "pdf_page": 124,
+    "page_label": "111"
+  },
+  {
+    "text": "Şekil E3.7 G5 — Eğimli arazilerde toprak kayması",
+    "name": "RevDec10_60126",
+    "level": 1,
+    "kind": "F",
+    "pdf_page": 125,
+    "page_label": "112"
+  },
+  {
+    "text": "Şekil E3.8 G6 — Dolu yağışında araçların zarar görmesi",
+    "name": "RevDec10_60127",
+    "level": 1,
+    "kind": "F",
+    "pdf_page": 126,
+    "page_label": "113"
+  },
+  {
+    "text": "Şekil E3.9 G7 — Deprem sırasında güvenli alan oluşturma",
+    "name": "RevDec10_60128",
+    "level": 1,
+    "kind": "F",
+    "pdf_page": 127,
+    "page_label": "114"
+  },
+  {
+    "text": "Şekil E3.10 G8 — Depremde bina hasarı",
+    "name": "RevDec10_60129",
+    "level": 1,
+    "kind": "F",
+    "pdf_page": 128,
+    "page_label": "115"
+  },
+  {
+    "text": "Şekil E3.11 G9 — Orman yangınlarının erken fark edilmesi",
+    "name": "RevDec10_60130",
+    "level": 1,
+    "kind": "F",
+    "pdf_page": 129,
+    "page_label": "116"
+  },
+  {
+    "text": "Şekil E3.12 G10 — Sel sonrasında suyun kirlenmesi",
+    "name": "RevDec10_60131",
+    "level": 1,
+    "kind": "F",
+    "pdf_page": 130,
+    "page_label": "117"
+  },
+  {
+    "text": "Şekil E3.13 G11 — Çığ ve sel etkisinin azaltılması",
+    "name": "RevDec10_60132",
+    "level": 1,
+    "kind": "F",
+    "pdf_page": 131,
+    "page_label": "118"
+  },
+  {
+    "text": "Şekil E3.14 G12 — Depremde binayı boşaltamama",
+    "name": "RevDec10_60133",
+    "level": 1,
+    "kind": "F",
+    "pdf_page": 132,
+    "page_label": "119"
+  },
+  {
+    "text": "Şekil E3.15 G14 — Orman yangınının büyümesi",
+    "name": "RevDec10_60134",
+    "level": 1,
+    "kind": "F",
+    "pdf_page": 133,
+    "page_label": "120"
+  },
+  {
+    "text": "Şekil E3.16 G15 — Zemin kat ve altındaki su baskınları",
+    "name": "RevDec10_60135",
+    "level": 1,
+    "kind": "F",
+    "pdf_page": 134,
+    "page_label": "121"
+  },
+  {
+    "text": "Şekil E3.17 G16 — Yanardağ çevresinde yaşam risklerine ilişkin farkındalık",
+    "name": "RevDec10_60136",
+    "level": 1,
+    "kind": "F",
+    "pdf_page": 135,
+    "page_label": "122"
+  },
+  {
+    "text": "Şekil E3.18 G17 — Yanardağdan çıkan gazların yayılması",
+    "name": "RevDec10_60137",
+    "level": 1,
+    "kind": "F",
+    "pdf_page": 136,
+    "page_label": "123"
+  },
+  {
+    "text": "Şekil E3.19 G18 — Taşkının etkilerini azaltma",
+    "name": "RevDec10_60138",
+    "level": 1,
+    "kind": "F",
+    "pdf_page": 137,
+    "page_label": "124"
+  }
+]
