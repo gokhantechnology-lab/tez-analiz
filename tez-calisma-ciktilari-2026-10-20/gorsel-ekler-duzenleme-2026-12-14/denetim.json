@@ -1,0 +1,48 @@
+{
+  "pdf_pages": 138,
+  "source_144_page_copy_unchanged": true,
+  "body_content_preserved_with_logged_writing_edits": true,
+  "body_paragraph_multiset_preserved": true,
+  "native_subscript_notation_preserved": true,
+  "all_table_data_rows_preserved": true,
+  "approved_abstract_text_preserved": true,
+  "source_sha256": "ee8c4058a896cb837a8a0b293ec2f461f11fad3b1124ff9f8bdba3b6943029a4",
+  "ordinary_paragraphs_checked": 525,
+  "paragraph_issues": [],
+  "toc_targets": 139,
+  "table_captions_checked": 33,
+  "figure_captions_checked": 26,
+  "numeric_cells_right_aligned": 255,
+  "chapter_opening_pages_without_number": [
+    17,
+    29,
+    66,
+    88,
+    99,
+    111,
+    116
+  ],
+  "page_number_sequence_errors": [],
+  "all_pdf_text_fonts": [
+    "TimesNewRomanPS-BoldItal",
+    "TimesNewRomanPS-BoldMT",
+    "TimesNewRomanPS-ItalicMT",
+    "TimesNewRomanPSMT"
+  ],
+  "pdf_font_sizes": [
+    7.0,
+    11.0,
+    12.0
+  ],
+  "blank_pages": [],
+  "off_page_text": [],
+  "margin_flags": [],
+  "writing_flags": [],
+  "software": "LibreOffice PDF export with explicit actual Times New Roman font configuration",
+  "real_Microsoft_Word_check_completed": false,
+  "similarity_report_completed": false,
+  "image_blocks_inside_margins": 27,
+  "image_margin_issues": [],
+  "archive_captions_on_19_distinct_pages": true,
+  "project_header_Grup_single_line": true
+}

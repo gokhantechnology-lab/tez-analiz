@@ -1,0 +1,97 @@
+{
+  "original_picture_bytes_and_occurrence_counts_unchanged": true,
+  "original_drawing_count": 28,
+  "new_drawing_count": 28,
+  "archive_images": 19,
+  "archive_image_sizes_cm": [
+    [
+      13.63,
+      15.5
+    ],
+    [
+      11.63,
+      15.5
+    ],
+    [
+      11.62,
+      15.5
+    ],
+    [
+      11.62,
+      15.5
+    ],
+    [
+      11.62,
+      15.5
+    ],
+    [
+      11.62,
+      15.5
+    ],
+    [
+      10.97,
+      15.5
+    ],
+    [
+      15.0,
+      11.61
+    ],
+    [
+      15.0,
+      11.25
+    ],
+    [
+      11.62,
+      15.5
+    ],
+    [
+      11.62,
+      15.5
+    ],
+    [
+      11.63,
+      15.5
+    ],
+    [
+      8.73,
+      15.5
+    ],
+    [
+      11.62,
+      15.5
+    ],
+    [
+      15.0,
+      10.71
+    ],
+    [
+      15.0,
+      11.25
+    ],
+    [
+      12.55,
+      15.5
+    ],
+    [
+      11.63,
+      15.5
+    ],
+    [
+      11.62,
+      15.5
+    ]
+  ],
+  "appendix_tables_before": 10,
+  "appendix_tables_after": 4,
+  "IBDO_rows": 25,
+  "PCBO_rows": 35,
+  "project_rows": 18,
+  "main_figure_group_order": [
+    2,
+    3,
+    4,
+    15,
+    18
+  ],
+  "no_research_body_paragraphs_removed": true
+}
