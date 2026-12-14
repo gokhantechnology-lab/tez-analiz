@@ -1,0 +1,46 @@
+[
+  {
+    "table": "Tablo 3.3. 1. ve 2. Haftalarda Etkinlikler ve Roller",
+    "widths_cm": [
+      1.4,
+      4.8,
+      4.6,
+      4.7
+    ],
+    "cell_side_padding_cm": 0.15,
+    "font_size_points": 11
+  },
+  {
+    "table": "Tablo 3.4. 3. ve 4. Haftalarda Etkinlikler ve Roller",
+    "widths_cm": [
+      1.4,
+      4.8,
+      4.6,
+      4.7
+    ],
+    "cell_side_padding_cm": 0.15,
+    "font_size_points": 11
+  },
+  {
+    "table": "Tablo 3.5. 5. ve 6. Haftalarda Etkinlikler ve Roller",
+    "widths_cm": [
+      1.4,
+      4.8,
+      4.6,
+      4.7
+    ],
+    "cell_side_padding_cm": 0.15,
+    "font_size_points": 11
+  },
+  {
+    "table": "Tablo 3.6. 7. ve 8. Haftalarda Etkinlikler ve Roller",
+    "widths_cm": [
+      1.4,
+      4.8,
+      4.6,
+      4.7
+    ],
+    "cell_side_padding_cm": 0.15,
+    "font_size_points": 11
+  }
+]
