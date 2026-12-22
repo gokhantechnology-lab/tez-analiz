@@ -1,0 +1,21 @@
+{
+  "source_sha256": "b876e6a6a98c2b39c8f9a2d1976ada070c48e3f7445be36f5dac0297d9179584",
+  "pdf_pages": 139,
+  "symbol_removed_from_items": [
+    9,
+    22,
+    29
+  ],
+  "legend_added": "*: Olumsuz yönde ifade edilen madde.",
+  "legend_pdf_page": 118,
+  "legend_printed_page": 102,
+  "second_form_pdf_page": 119,
+  "second_form_printed_page": 103,
+  "all_item_wording_preserved_except_requested_symbols": true,
+  "all_scores_and_analysis_tables_unchanged": true,
+  "all_images_unchanged": true,
+  "outside_two_scale_form_pages_pdf_text_identical": true,
+  "index_and_pagination_unchanged": true,
+  "source_file_unchanged": true,
+  "underlying_35_vs_original_scoring_issue_resolved": false
+}
