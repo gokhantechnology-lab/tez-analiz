@@ -1,0 +1,306 @@
+[
+  {
+    "no": 1,
+    "old_pdf_page": 6,
+    "old_printed_page": "iii",
+    "advisor_note": "kaç öğretmen adayının çalışmaya katıldığını ekleyelim. çalışmanın kaç hafta sürdüüğü bilgisini de ekleyelim.",
+    "status": "Uygulandı",
+    "response": "Özetin yöntem paragrafına 40 öğretmen adayı ve sekiz haftalık uygulama bilgisi eklendi; İngilizce özete de yansıtıldı."
+  },
+  {
+    "no": 2,
+    "old_pdf_page": 7,
+    "old_printed_page": "iv",
+    "advisor_note": "pre-service mi? preservice mi? hangi kullanım ise onu yazalım ltfn. tek bir dil olsun.",
+    "status": "Uygulandı",
+    "response": "Tezin kendi İngilizce anlatımında preservice kullanımı tekleştirildi. Kaynakçadaki yayın başlıklarının özgün yazımı değiştirilmedi."
+  },
+  {
+    "no": 3,
+    "old_pdf_page": 24,
+    "old_printed_page": "8",
+    "advisor_note": "\" ,\" koyalım .",
+    "status": "Uygulandı",
+    "response": "Amaç cümlesinde değişimi ifadesinden sonra virgül eklendi."
+  },
+  {
+    "no": 4,
+    "old_pdf_page": 29,
+    "old_printed_page": "13",
+    "advisor_note": "t.y.? nedir tarih yok mu? nereden buldun? buna link snulabilir.",
+    "status": "Uygulandı",
+    "response": "Finlandiya ve Singapur kurumlarının Türkçe/İngilizce adları birlikte verildi. Finlandiya resmî sayfasının bağlantısı, programın 2014/2016 tarihleri ile web sayfasının tarihsiz oluşunun ayrımı kısa kaynak notunda açıklandı. Sayfaya yayın yılı uydurulmadı."
+  },
+  {
+    "no": 5,
+    "old_pdf_page": 29,
+    "old_printed_page": "13",
+    "advisor_note": "ink ve türkçe formları ortak şekilde ekleyelim ltfn. aşağıdakini de buna göre yapılandırırsan sevinirim.",
+    "status": "Uygulandı",
+    "response": "Finlandiya ve Singapur kurumlarının Türkçe/İngilizce adları birlikte verildi. Finlandiya resmî sayfasının bağlantısı, programın 2014/2016 tarihleri ile web sayfasının tarihsiz oluşunun ayrımı kısa kaynak notunda açıklandı. Sayfaya yayın yılı uydurulmadı."
+  },
+  {
+    "no": 6,
+    "old_pdf_page": 31,
+    "old_printed_page": "15",
+    "advisor_note": "?",
+    "status": "Uygulandı",
+    "response": "Tek soru işareti kesin silme talebi sayılmadı. Önceki Finlandiya açıklamasının tekrarı yerine ders bağlamıyla ilişkisi yazıldı; aynı resmî kaynak korundu."
+  },
+  {
+    "no": 7,
+    "old_pdf_page": 32,
+    "old_printed_page": "16",
+    "advisor_note": "arka arkaya aynı kaynak?",
+    "status": "Uygulandı",
+    "response": "Jonassen (2000) kaynağına dayanan ardışık, ilişkili açıklamalar içerik kaybı olmadan birleştirildi; aynı kaynağı art arda adlandırma azaltıldı."
+  },
+  {
+    "no": 8,
+    "old_pdf_page": 48,
+    "old_printed_page": "32",
+    "advisor_note": "tek bir kaynağı doğrıdan atıf gösterecek şekilde bu kımsı yapılandırmaz mıyız?",
+    "status": "Uygulandı",
+    "response": "Fitriani vd. (2025), Tablo 1, s. 2281 doğrudan incelendi. Şema, oradaki dört aşamaya göre yeniden çizildi ve yalnız bu kaynağa dayandırıldı. Beş aşamalı karma kaynak özeti kaldırıldı."
+  },
+  {
+    "no": 9,
+    "old_pdf_page": 64,
+    "old_printed_page": "48",
+    "advisor_note": "devam eden derken? çalışmalar hala sürüyor mu? nereden biliyorsun? biz bunu sunamayız ki referans olarak.",
+    "status": "Uygulandı",
+    "response": "Devam Eden Araştırmalar başlığı kaldırıldı. İlgili çalışmalar aynı Tablo 2.1 altında, ikinci sayfada (Devamı) başlığıyla sunuldu."
+  },
+  {
+    "no": 10,
+    "old_pdf_page": 65,
+    "old_printed_page": "49",
+    "advisor_note": "bu tablo ortada kalmış. bunu metinden sonra açacağımız bir iki satırlık bir paragraf ile bağlayalım. sornasında buradaki bağlamları tablo altına özet şekilnde bir kaç satır geçelim. aksi  halde ortada kalacak bu kısım.",
+    "status": "Uygulandı",
+    "response": "Yakın tarihli tezler tablosuna öncesinde bağlayıcı paragraf ve sonrasında kısa karşılaştırma açıklaması eklendi. Tablo yeni numarasıyla 2.2 oldu."
+  },
+  {
+    "no": 11,
+    "old_pdf_page": 66,
+    "old_printed_page": "50",
+    "advisor_note": "bu paragrafta \"n\" harflerinin yazımı neden italik?",
+    "status": "Uygulandı",
+    "response": "Ana bölüm başlıkları 1. Giriş / 2. Kavramsal Çerçeve ve İlgili Araştırmalar / 3. Yöntem / 4. Bulgular / 5. Sonuç, Tartışma ve Öneriler olarak tekleştirildi. Kılavuz 3.10 düzey 1: ortalı, kalın, sözcük başlangıçları büyük; kılavuz 3.5: 12 punto. Kelime içindeki yanlış italik n/p/r vb. harfleri düzeltildi; bağımsız istatistik simgeleri korundu."
+  },
+  {
+    "no": 12,
+    "old_pdf_page": 66,
+    "old_printed_page": "50",
+    "advisor_note": "enstitü yazım kılavuzunda ana başlık yazımı bu şekilde mi?????? ltfn kontrol eder misin? tüm ana başlıklar için de ltfn ...",
+    "status": "Uygulandı",
+    "response": "Ana bölüm başlıkları 1. Giriş / 2. Kavramsal Çerçeve ve İlgili Araştırmalar / 3. Yöntem / 4. Bulgular / 5. Sonuç, Tartışma ve Öneriler olarak tekleştirildi. Kılavuz 3.10 düzey 1: ortalı, kalın, sözcük başlangıçları büyük; kılavuz 3.5: 12 punto. Kelime içindeki yanlış italik n/p/r vb. harfleri düzeltildi; bağımsız istatistik simgeleri korundu."
+  },
+  {
+    "no": 13,
+    "old_pdf_page": 67,
+    "old_printed_page": "51",
+    "advisor_note": "araştırmanın sınırlılıklarına eklenebilir öğrenci sayısınıdaki sınırlılık.",
+    "status": "Uygulandı",
+    "response": "Çalışma grubunun 40 öğretmen adayıyla sınırlı olduğu 1.4 Araştırmanın Sınırlılıkları bölümüne eklendi."
+  },
+  {
+    "no": 14,
+    "old_pdf_page": 69,
+    "old_printed_page": "53",
+    "advisor_note": "bu kısma ilişkin detay yazmamızı istemişti hocalar. onu nereye ekledin. bu kısımda göremedim? oya hocanın gönderdiği başlıktan yararlanalım demiştim.",
+    "status": "Uygulandı",
+    "response": "PÇBÖ puan yönü; yanıt seçenekleri, olumlu/olumsuz madde kuruluşu, 7 − ham puan dönüşümü ve negatif farkın olumlu yorumu üzerinden ayrıntılandırıldı. Taylan (1990), basılı ss. 40–41/PDF 45–46 doğrudan okundu ve açıklamaya eklendi. Mevcut puanlama/analiz yeniden hesaplanmadı."
+  },
+  {
+    "no": 15,
+    "old_pdf_page": 69,
+    "old_printed_page": "53",
+    "advisor_note": "yöntem kısmında problem çözme becerisinin sonuçları için az puanların olumlu çok puanların olumsuz olması durumu detaylı açıklanacak. Ölçek puanlama kriterlerine göre neden bu şekilde kullanıldığını açıklayalım. Bunu kullanan bir tez üzerinden açıklamalara bakalım.  Oya hocanın göndereceği yapay zeka açıklamasından yararlanarak bu kısmı açıklayalım.\r  ...bu şekilde not düşmüşüm. ...burada göremedim. var ise başka yerde ltfn bana göndrrir misin işaretleyip. ben kaçırmış olmayayım.",
+    "status": "Uygulandı",
+    "response": "PÇBÖ puan yönü; yanıt seçenekleri, olumlu/olumsuz madde kuruluşu, 7 − ham puan dönüşümü ve negatif farkın olumlu yorumu üzerinden ayrıntılandırıldı. Taylan (1990), basılı ss. 40–41/PDF 45–46 doğrudan okundu ve açıklamaya eklendi. Mevcut puanlama/analiz yeniden hesaplanmadı."
+  },
+  {
+    "no": 16,
+    "old_pdf_page": 70,
+    "old_printed_page": "54",
+    "advisor_note": "alan yerine beceri yazalım mı?",
+    "status": "Uygulandı",
+    "response": "Özgün envanter için toplam alfa .90 ve alt ölçek aralığı .72–.85, bu değerleri aktaran Rahmani ve Ulu (2025) üzerinden önce verildi; mevcut örneklem değerleri sonda korundu. Tablo 3.2 başlığı Değerlendirilen Beceri oldu. Ön/son testlerin gün ve ay ayrıntıları silindi; sekiz hafta ve ölçüm sırası korundu."
+  },
+  {
+    "no": 17,
+    "old_pdf_page": 70,
+    "old_printed_page": "54",
+    "advisor_note": "bu tar,h detayına ihtiyaç yok gökhan. silelim ltfn.",
+    "status": "Uygulandı",
+    "response": "Özgün envanter için toplam alfa .90 ve alt ölçek aralığı .72–.85, bu değerleri aktaran Rahmani ve Ulu (2025) üzerinden önce verildi; mevcut örneklem değerleri sonda korundu. Tablo 3.2 başlığı Değerlendirilen Beceri oldu. Ön/son testlerin gün ve ay ayrıntıları silindi; sekiz hafta ve ölçüm sırası korundu."
+  },
+  {
+    "no": 18,
+    "old_pdf_page": 70,
+    "old_printed_page": "54",
+    "advisor_note": "aynı şekilde",
+    "status": "Uygulandı",
+    "response": "Özgün envanter için toplam alfa .90 ve alt ölçek aralığı .72–.85, bu değerleri aktaran Rahmani ve Ulu (2025) üzerinden önce verildi; mevcut örneklem değerleri sonda korundu. Tablo 3.2 başlığı Değerlendirilen Beceri oldu. Ön/son testlerin gün ve ay ayrıntıları silindi; sekiz hafta ve ölçüm sırası korundu."
+  },
+  {
+    "no": 19,
+    "old_pdf_page": 70,
+    "old_printed_page": "54",
+    "advisor_note": "özgün araştırmada yer alan değerleri de sunalım. onu öne ekle ltfn diğer ölçekte old. gibi. bizimki sonda kalsın.",
+    "status": "Uygulandı",
+    "response": "Özgün envanter için toplam alfa .90 ve alt ölçek aralığı .72–.85, bu değerleri aktaran Rahmani ve Ulu (2025) üzerinden önce verildi; mevcut örneklem değerleri sonda korundu. Tablo 3.2 başlığı Değerlendirilen Beceri oldu. Ön/son testlerin gün ve ay ayrıntıları silindi; sekiz hafta ve ölçüm sırası korundu."
+  },
+  {
+    "no": 20,
+    "old_pdf_page": 71,
+    "old_printed_page": "55",
+    "advisor_note": "bu   grup kişi mi başlangıtaki sayı mı onu da ekleyellim.",
+    "status": "Uygulandı",
+    "response": "Kullanıcı doğrulamasıyla sınıfta toplam 18 proje grubu oluşturulduğu açıkça yazıldı. Grup sayısı kişi sayısı gibi sunulmadı."
+  },
+  {
+    "no": 21,
+    "old_pdf_page": 73,
+    "old_printed_page": "57",
+    "advisor_note": "bu tablolar neden ayrı? birleştirilebilir eğer ki net bir anlamı  yoksa ayrımın.",
+    "status": "Uygulandı",
+    "response": "Dört ayrı haftalık tablo tek Tablo 3.3 Haftalık Etkinlikler ve Roller altında, sekiz haftanın tamamını içerecek biçimde bir sayfada birleştirildi."
+  },
+  {
+    "no": 22,
+    "old_pdf_page": 74,
+    "old_printed_page": "58",
+    "advisor_note": "neden 3 tabo şeklinde...? anlamlandıramadım bir türlü. prob. çözme basamakları bağlamında mı ayırdın ? eğer öyle ise ltfn bir açıklama ekle neden 3 ayrı tablo olarak numaralandırdığını. eğer değilse de tek tablo haline getir ltfn.",
+    "status": "Uygulandı",
+    "response": "Haftalık tablo ayrımı kaldırıldı. PTÖ eşleştirmesinin üç parçalı düzeni de tek Tablo 3.4 olarak birleştirildi; altı bileşen bir sayfada."
+  },
+  {
+    "no": 23,
+    "old_pdf_page": 75,
+    "old_printed_page": "59",
+    "advisor_note": "arşivdeki derken?",
+    "status": "Uygulandı",
+    "response": "Arşivdeki problem kayıtları yerine uygulama sırasında tutulan proje kayıtları ile öğrencilerin hazırladığı poster ve ürün fotoğrafları denildi."
+  },
+  {
+    "no": 24,
+    "old_pdf_page": 76,
+    "old_printed_page": "60",
+    "advisor_note": "neden iki ayrı tablo? anlamadım bu kısmı mantığı nedir?",
+    "status": "Uygulandı",
+    "response": "G1–G18 proje listesi tek Tablo 3.5 altında düzenlendi. İlk sayfa G1–G9, sonraki sayfa G10–G18; aynı numara ve (Devamı) başlığı, aynı sütunlar, 11 punto. Hiçbir proje satırı bölünmedi."
+  },
+  {
+    "no": 25,
+    "old_pdf_page": 77,
+    "old_printed_page": "61",
+    "advisor_note": "?",
+    "status": "Uygulandı",
+    "response": "Proje listesinin üçüncü ayrı tablo numarası kaldırıldı. Ayrıca rubriklerden elde edilen puanların araştırmanın herhangi bir bölümünde veri kaynağı olarak kullanılmadığı açıkça eklendi; ders değerlendirmesi ile ölçek analizleri ayrıldı."
+  },
+  {
+    "no": 26,
+    "old_pdf_page": 77,
+    "old_printed_page": "61",
+    "advisor_note": "bu  kısma rubriklerden elde edilen sonuçlar araştırmanın her hangi bir bölümünde veri kaynağı olarak kullanılmamıştır...şeklinde bir açıklam ayazıp ardına senin ifadeni ekleyelim.",
+    "status": "Uygulandı",
+    "response": "Proje listesinin üçüncü ayrı tablo numarası kaldırıldı. Ayrıca rubriklerden elde edilen puanların araştırmanın herhangi bir bölümünde veri kaynağı olarak kullanılmadığı açıkça eklendi; ders değerlendirmesi ile ölçek analizleri ayrıldı."
+  },
+  {
+    "no": 27,
+    "old_pdf_page": 78,
+    "old_printed_page": "62",
+    "advisor_note": "gökhan projelerin yalnızca örnek bağlam oluşturması adına sunulduğunu mutlaka ekleyellim burada bir yere.",
+    "status": "Uygulandı",
+    "response": "Proje ve ürün örneklerinin öğretim sürecinin bağlamını somutlaştırmak amacıyla sunulduğunu açıklayan paragraf eklendi."
+  },
+  {
+    "no": 28,
+    "old_pdf_page": 86,
+    "old_printed_page": "70",
+    "advisor_note": "ekle ltfn. bir tane de olsa elimizde kele ltfn",
+    "status": "Açık",
+    "response": "AÇIK: Enstitü/etik onay belgesi ve ölçek kullanım izni taramaları kullanıcıda; henüz teslim edilmedi. Uydurma belge/tarih/sayı eklenmedi."
+  },
+  {
+    "no": 29,
+    "old_pdf_page": 86,
+    "old_printed_page": "70",
+    "advisor_note": "eklenecek sanırım",
+    "status": "Açık",
+    "response": "AÇIK: Enstitü/etik onay belgesi ve ölçek kullanım izni taramaları kullanıcıda; henüz teslim edilmedi. Uydurma belge/tarih/sayı eklenmedi."
+  },
+  {
+    "no": 30,
+    "old_pdf_page": 89,
+    "old_printed_page": "73",
+    "advisor_note": "., birlikte mi yanlış mı görüyorum? yalnızca . olmalı.. .... \", \"   kalklamlı. tüm analizler için. ben o şekilde ifade emek istedim notlarda lakin sanırım aktaramadm.",
+    "status": "Uygulandı",
+    "response": "Analiz anlatımlarında ve tablo hücrelerinde ondalık virgüller noktaya dönüştürüldü. Sayısal değerler ve anlamlılık kararları değişmedi."
+  },
+  {
+    "no": 31,
+    "old_pdf_page": 89,
+    "old_printed_page": "73",
+    "advisor_note": "\". \"olmalı hepsi",
+    "status": "Uygulandı",
+    "response": "Analiz anlatımlarında ve tablo hücrelerinde ondalık virgüller noktaya dönüştürüldü. Sayısal değerler ve anlamlılık kararları değişmedi."
+  },
+  {
+    "no": 32,
+    "old_pdf_page": 90,
+    "old_printed_page": "74",
+    "advisor_note": "\". \" şeklinde hepsini düzelt ltfn",
+    "status": "Uygulandı",
+    "response": "Sıra tabloları ve analiz notlarında aynı noktalı gösterim uygulandı."
+  },
+  {
+    "no": 33,
+    "old_pdf_page": 102,
+    "old_printed_page": "86",
+    "advisor_note": "özyeterliğe ilişkin gücen ile bu kısım pek bağdaşmaz.",
+    "status": "Uygulandı",
+    "response": "Problem Çözmeye Güvenme ile fen öğretimi/PTÖ öz yeterliğini benzeştiren paragraf yeniden yazıldı. Tartışma doğrudan problem çözmeye güvenme boyutu ve uygulamadaki görevler üzerinden sürdürüldü; ilgisiz öz yeterlik karşılaştırması çıkarıldı."
+  },
+  {
+    "no": 34,
+    "old_pdf_page": 102,
+    "old_printed_page": "86",
+    "advisor_note": "alttaki cümle ile yordamaya çalışmışsın. lakin ilk başta öz yerelik olarak giriş yapmasan daha iyi olur.",
+    "status": "Uygulandı",
+    "response": "Problem Çözmeye Güvenme ile fen öğretimi/PTÖ öz yeterliğini benzeştiren paragraf yeniden yazıldı. Tartışma doğrudan problem çözmeye güvenme boyutu ve uygulamadaki görevler üzerinden sürdürüldü; ilgisiz öz yeterlik karşılaştırması çıkarıldı."
+  },
+  {
+    "no": 35,
+    "old_pdf_page": 103,
+    "old_printed_page": "87",
+    "advisor_note": "fazla yordanmış :) zorla da olsa ilişkilendirilmiş izlenimi var gibi:(",
+    "status": "Uygulandı",
+    "response": "Fitriani ile farklı alt yapılar üzerinden kurulan zorlanmış ortaklık cümleleri çıkarıldı. Yaklaşma–Kaçınma Stili bulgusu ve ona ilişkin doğrudan açıklama korundu."
+  },
+  {
+    "no": 36,
+    "old_pdf_page": 114,
+    "old_printed_page": "98",
+    "advisor_note": "ilk yazar aghaei...kontrol et ltn bu kaynağı...içerikte de ilk yazarı değiştir ltfn",
+    "status": "Uygulandı",
+    "response": "Özgün PMC makalesi ve PubMed/Europe PMC kaydı ilk yazarın Nahid Aghaei olduğunu doğruladı. Crossref kaydı ters sırada olduğu için esas alınmadı. Kaynakça Aghaei, Seyedin ve Sanaeinasab sırasıyla düzeltildi; metin içindeki sekiz atıfta yazar adı değiştirildi. Kaynakça Türkçe harf sırası gözetilerek yeniden sıralandı; S, Ş’den önce geliyor."
+  },
+  {
+    "no": 37,
+    "old_pdf_page": 114,
+    "old_printed_page": "98",
+    "advisor_note": "Ş  harfi S harfinden önce gelemez...ltfn düzenleelim. alfabetik olarak yazıma bakalım \rkaynakça geneli için. ing ile türkçe farkını unutmayalım.",
+    "status": "Uygulandı",
+    "response": "Özgün PMC makalesi ve PubMed/Europe PMC kaydı ilk yazarın Nahid Aghaei olduğunu doğruladı. Crossref kaydı ters sırada olduğu için esas alınmadı. Kaynakça Aghaei, Seyedin ve Sanaeinasab sırasıyla düzeltildi; metin içindeki sekiz atıfta yazar adı değiştirildi. Kaynakça Türkçe harf sırası gözetilerek yeniden sıralandı; S, Ş’den önce geliyor."
+  },
+  {
+    "no": 38,
+    "old_pdf_page": 117,
+    "old_printed_page": "101",
+    "advisor_note": "bu maddeleri açıklayalım sondaki \" *  \"  sondaki işaretler. bir öncekinde de belirtmeni istemiştim. onu hiç bir yerde göremedim .var da ben mi görmedim.",
+    "status": "Açık",
+    "response": "AÇIK: Kaynak formdaki * ve Ω işaretleri için kesin açıklama henüz uygulanmadı. Özgün formdaki Ω işaretli 9/22/29 maddeleri ile daha önce gerçek SPSS çıktısında doğrulanan 35 maddelik toplam kullanımının ilişkisi kullanıcıya soruldu. Puanlar değiştirilmedi; açıklama varsayımla yazılmadı."
+  }
+]

@@ -1,0 +1,45 @@
+{
+  "pdf_pages": 139,
+  "source_sha256": "e299cc6b8b629f2986dafe1fd6e05824e00527498f51a6081cfb9954d572f471",
+  "all_table_data_rows_preserved": true,
+  "drawings": 28,
+  "original_photo_and_other_image_occurrences_preserved": 27,
+  "single_replaced_figure": "Şekil 2.1 — Fitriani vd. (2025), Tablo 1: dört aşama",
+  "logical_table_captions": 24,
+  "physical_table_blocks": 27,
+  "reference_entries": 41,
+  "index_entries": 130,
+  "table_layout_errors": [],
+  "blank_pages": [],
+  "overflow": [],
+  "fonts": [
+    "TimesNewRomanPS-BoldItal",
+    "TimesNewRomanPS-BoldMT",
+    "TimesNewRomanPS-ItalicMT",
+    "TimesNewRomanPSMT"
+  ],
+  "font_sizes": [
+    7.0,
+    11.0,
+    12.0
+  ],
+  "accidental_symbol_italics": [],
+  "source_word_unchanged": true,
+  "open_items": [
+    "Ek2 * ve Ω açıklaması / doğrulanmış 35 madde kullanımıyla kaynak form arasındaki fark: kullanıcıya soruldu",
+    "Etik/enstitü onay taraması",
+    "Ölçek kullanım izinleri",
+    "Gerçek Microsoft Word son görünümü",
+    "Güncel benzerlik raporu"
+  ],
+  "page_number_errors": [],
+  "chapter_opening_pdf_pages": [
+    17,
+    29,
+    66,
+    89,
+    100,
+    112,
+    117
+  ]
+}

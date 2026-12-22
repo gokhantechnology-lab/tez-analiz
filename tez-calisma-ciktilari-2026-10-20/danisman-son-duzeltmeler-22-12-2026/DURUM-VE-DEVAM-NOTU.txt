@@ -1,0 +1,8 @@
+Son çalışma: 22 Aralık danışman notları, ayrı kopya. Eski kaynak SHA256 e299cc6b8b629f2986dafe1fd6e05824e00527498f51a6081cfb9954d572f471; değiştirilmedi.
+Yeni dosya 139 sayfa. 35/38 yorum uygulandı. Açık: 2 gerçek belge ekleme notu ve 117. PDF sayfasındaki * işareti açıklaması.
+Kullanıcı hesaplamanın bilinip bilinmediğini sordu; bilindiği açıklandı: 40 eşleşen katılımcı, önceden kodlanmış maddeler, 35 maddelik toplam ortalama, gerçek SPSS karşılaştırması. Puanlama kapalı; değiştirilmedi. Özgün formda Ω 9/22/29 için puanlama dışı işareti olarak yorumlanıyor; mevcut 35 toplam hesabını otomatik değiştirerek veya ek notta yanlış biçimde dışlandı diyerek çözme. Konuyu kullanıcıyla görüş; henüz yönerge/karar gelmedi.
+Hocanın doğrudan talebi yıldızların açıklanması; 35 maddelik hesaplamayı yeniden yapma talebi değil. Bu iki konuyu karıştırma.
+Etik/enstitü onay belgesi ve ölçek izinleri kullanıcıda değil; ne kaldı diye sorarsa hatırlat. İmza takibi kullanıcıya ait.
+Özgün kaynak doğrulaması: Aghaei ilk yazar; PMC6089020/PubMed30159344. Crossref ters kayıtlı, onu esas alma.
+Fitriani2025 Tablo1 s2281 4 aşama, 5 değil. Kaynakça yeni 41. Dizin 130. 24 mantıksal tablo/27 fiziksel blok; devam başlıkları dizinde yinelenmez.
+Çalışma dosyaları /workspace/tez-calisma/danisman-son-notlar-22-12-2026. Scriptler ara işlemleri kapsar; son dosyaya yapılan son düzeltmelerden sonra baştan topluca çalıştırma. Yeni Word/PDF ve denetim raporu bu klasörde korunur.
