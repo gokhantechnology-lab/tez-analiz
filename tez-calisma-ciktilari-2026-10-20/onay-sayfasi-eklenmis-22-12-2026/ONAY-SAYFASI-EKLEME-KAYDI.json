@@ -1,0 +1,26 @@
+{
+  "source_sha256": "a232b793b6f21efe6492f7a2f54e2465d6dd33992f57f710fa65700b706e697f",
+  "source_unchanged": true,
+  "pdf_pages_before": 139,
+  "pdf_pages_after": 140,
+  "approval_pdf_page": 4,
+  "approval_page_label": "i",
+  "ethics_statement_pdf_page": 5,
+  "ethics_statement_page_label": "ii",
+  "body_text_and_numbers_unchanged": true,
+  "all_research_table_cells_unchanged": true,
+  "drawings": 28,
+  "index_targets": 131,
+  "wet_signatures_added": false,
+  "print_page_is_exact_integrated_pdf_page": true,
+  "official_rule": "Unsigned approval page in electronic thesis; one separately delivered wet-signed approval page; separately wet-signed ethics statement",
+  "source_rules": "https://ebe.marmara.edu.tr/ogrenci/tez-teslim-kurallari",
+  "source_template": "https://ebe.marmara.edu.tr/dosya/ebe/ONAY%20SAYFASI.docx",
+  "open_items": [
+    "Etik/enstitü onay taraması",
+    "Ölçek kullanım izinleri",
+    "Daha önce kaydedilen 35 maddelik puanlama/yönerge farkının ayrı yöntem kontrolü",
+    "Gerçek Microsoft Word görünümü",
+    "Güncel benzerlik raporu"
+  ]
+}

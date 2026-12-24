@@ -1,0 +1,8 @@
+En güncel kopya: Onay sayfası eklenmiş 140 sayfalık tez. Önceki ölçek işaretleri düzenlenmiş139korundu.
+ONAY PDF4/romeni, etikbeyan PDF5/ii, giriş PDF18/1. Gövde ve araştırma verileri aynen korunur.
+Kullanıcı yarın ıslak imza almaya gidecek; tek sayfalık GOKHAN-KAYA-ONAY-SAYFASI-ISLAK-IMZA.pdf hazır, tezin PDF4 sayfasından birebir ayrıldı. Jüri imza alanları boş.
+Resmîkurallar https://ebe.marmara.edu.tr/ogrenci/tez-teslim-kurallari madde2 elektronik onay imzasız;madde3 ayrı bir adet ıslak imzalı onay;madde4 ayrı ıslak imzalı Etik Beyan;madde7 elektroniktezde ıslakimza/TCkimlikvb yok. İmzalı onay taramasını tam PDF’ye ekleme.
+Örnekler906492/1010511 okundu; resmiONAYSAYFASI.docx indirildi, şablonmetni veüçjüridüzeni kullanıldı. Şablon13ptbaşlığı tez12ptkuralına uyarlandı.
+Kullanıcı bu akşam etik kurul belgesini getirmeyi planlıyor; ayrıca ölçek kullanım izinleri bekleniyor. Bunları “ne kaldı” diye sorduğunda hatırlat. Otomatik zamanlı hatırlatma kurulmadı.
+Etik kurul onayı, tezin önündeki kullanıcının imzaladığı Etik Beyandan farklı. Taramalarda imza/kişisel veri varsa elektronik teslim kuralına göre düzenle, orijinalleri koru.
+Önceki35maddelik toplam/yönergefarkıkontrolü açık: yıldız açıklaması eklendi,Ωistekleçıkarıldı,puanlamadeğişmedi. Sembolün kaldırılması yöntemfarkınıçözmüşsayılmaz.
