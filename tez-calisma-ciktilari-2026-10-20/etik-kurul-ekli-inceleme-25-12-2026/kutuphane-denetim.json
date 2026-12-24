@@ -1,0 +1,22 @@
+{
+  "pdf_pages": 140,
+  "approval_page_included": false,
+  "source_research_table_cells_preserved": true,
+  "source_28_images_preserved": true,
+  "drawings": 29,
+  "only_existing_body_paragraph_changed": "3.6 Araştırmanın Etik Boyutu",
+  "added_appendix": "Ek 5. Etik Kurul Onay Belgesi",
+  "index_targets": 132,
+  "table_blocks": 27,
+  "layout_errors": [],
+  "source_file_unchanged": true,
+  "chronology": "Kullanıcı etik onaydan sonra uygulandığını doğruladı; kesin uygulama tarihleri eklenmedi",
+  "not_final_for_submission_yet": [
+    "Ölçek kullanım izinlerinin gerçek belgeleri bekleniyor",
+    "YÖK referans numarası ve formu henüz oluşturulmadı",
+    "Kütüphane yükleme ve borçsuzluk belgeleri henüz alınmadı",
+    "Danışman/jüri ıslak imzaları alınmadı",
+    "Gerçek Word görünümü ve güncel benzerlik raporu doğrulanmadı",
+    "Önceki puanlama/yönerge kontrol kaydı ayrıca açık"
+  ]
+}
