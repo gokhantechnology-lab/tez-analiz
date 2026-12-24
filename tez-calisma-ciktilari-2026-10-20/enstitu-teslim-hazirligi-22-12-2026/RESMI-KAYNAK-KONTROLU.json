@@ -1,0 +1,18 @@
+{
+  "sources": {
+    "enstitu": "https://ebe.marmara.edu.tr/ogrenci/tez-teslim-kurallari",
+    "kutuphane": "https://kutuphane.marmara.edu.tr/hizmetler/tez-teslim-proseduru",
+    "formlar": "https://ebe.marmara.edu.tr/ogrenci/ogrenci-formlari"
+  },
+  "read_live": true,
+  "institution_rule_updated": "22.07.2025",
+  "library_rule_updated": "16.07.2024",
+  "institution_cd_count": 1,
+  "printed_bound_thesis_required": false,
+  "institution_approval_page": "unsigned in CD; one wet-signed copy on paper",
+  "library_approval_page": "excluded entirely from uploaded PDF",
+  "ethics_statement": "separate wet signed paper; different from ethics committee permission",
+  "publication_form_has_no_publication_option": true,
+  "all_personal_fields_and_consent_boxes_in_blank_forms_left_blank": true,
+  "automated_system_submission_performed": false
+}
