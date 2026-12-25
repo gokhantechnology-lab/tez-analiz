@@ -1,0 +1,17 @@
+{
+  "enstitu": {
+    "pages": 141,
+    "changed_pdf_pages": [
+      5
+    ],
+    "change": "Etik beyan tarihi 10/12/2026 → 26/12/2026. Kütüphane PDF 8: içindekilerde ön bölüm sayfa alanları gerçek Romen numaralarına güncellendi. Diğer sayfa metinleri ve tablolar aynı."
+  },
+  "kutuphane": {
+    "pages": 140,
+    "changed_pdf_pages": [
+      4,
+      8
+    ],
+    "change": "Etik beyan tarihi 10/12/2026 → 26/12/2026. Kütüphane PDF 8: içindekilerde ön bölüm sayfa alanları gerçek Romen numaralarına güncellendi. Diğer sayfa metinleri ve tablolar aynı."
+  }
+}
