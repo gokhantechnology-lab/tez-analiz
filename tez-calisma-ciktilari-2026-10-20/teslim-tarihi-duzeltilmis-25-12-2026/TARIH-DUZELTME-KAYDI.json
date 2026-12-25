@@ -1,0 +1,17 @@
+{
+  "correct_delivery_date": "25/12/2026",
+  "weekday": "Cuma",
+  "previous_date_incorrect": "26/12/2026",
+  "thesis_changes": {
+    "GOKHAN-KAYA-TEZ-ENSTITU-26-12-2026.docx": {
+      "new": "GOKHAN-KAYA-TEZ-ENSTITU-25-12-2026.docx",
+      "date_changes": 1
+    },
+    "GOKHAN-KAYA-TEZ-KUTUPHANE-26-12-2026.docx": {
+      "new": "GOKHAN-KAYA-TEZ-KUTUPHANE-25-12-2026.docx",
+      "date_changes": 1
+    }
+  },
+  "other_changes": "Yalnızca yazar etik beyan tarihi ve danışman formunun üst tarihi düzeltildi. Savunma 27/11/2026, etik onay 08.04.2025 ve YÖK 25.12.2026 korunuyor.",
+  "redaction": "Önceki geniş maskeleme korunmuştur; kurum kabulü teyit edilmemiştir."
+}

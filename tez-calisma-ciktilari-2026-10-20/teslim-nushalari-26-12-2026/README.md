@@ -1,3 +1,5 @@
+> **GEÇERSİZ TESLİM TARİHİ:** Bu klasör 26/12/2026 tarihli eski nüshadır. Güncel CD ve tez dosyaları için [25/12/2026 tarihli düzeltilmiş klasörü](../teslim-tarihi-duzeltilmis-25-12-2026/) kullanın.
+
 # 26/12/2026 teslim nüshaları
 
 - `10856245.pdf`: enstitü CD nüshası, 141 sayfa, imzasız tez onay sayfası içerir.
